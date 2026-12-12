@@ -1,0 +1,15 @@
+# Logistic Regression from Scratch (with Bias-Variance Diagnostics)
+
+A first-principles implementation of **Binary Logistic Regression** in pure **NumPy**, built and debugged through an end-to-end ML diagnostic workflow on `social_ads.csv`. Instead of treating model training as a black box, this project uses a leak-free **60/20/20 (Train / Cross-Validation / Test)** split, decision boundary visualizations, and error analysis to diagnose and resolve high bias.
+
+Verified against `sklearn.linear_model.LogisticRegression(penalty=None)`, achieving **exact test accuracy parity (`92.50%`)**.
+
+---
+
+## Project Structure
+
+```text
+logistic_regression_scratch/
+├── scratch_model.ipynb   # Pure NumPy implementation, CV diagnostics, threshold sweep & plots
+├── social_ads.csv        # Social network ads dataset (400 samples)
+└── README.md             # Experiment log and project documentation
